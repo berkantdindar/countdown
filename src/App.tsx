@@ -4,7 +4,7 @@ import route from "./assets/medya.png";
 import dugunMuzigi from "./assets/Sessiz_Yemin.mp3";
 
 // Hedef Tarih
-const TARGET = new Date("2026-08-30T18:00:00");
+const TARGET = new Date("2028-08-30T18:00:00");
 
 interface TimeLeft {
   d: number;
