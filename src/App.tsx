@@ -800,7 +800,7 @@ export default function App(): React.JSX.Element {
               textAlign: "center",
             }}
           >
-            30 · 08 · 2026 &nbsp;·&nbsp; Evleniyoruz!
+            30 · 08 · 2028 &nbsp;·&nbsp; Evleniyoruz!
           </div>
 
           {/* Kalpli Ayraç */}
