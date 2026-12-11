@@ -846,7 +846,7 @@ export default function App(): React.JSX.Element {
               ...z,
               display: "flex",
               gap: 10,
-              alignItems: "flex-end",
+              alignItems: "center",
               flexWrap: "wrap",
               justifyContent: "center",
             }}
